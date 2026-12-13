@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote fetch="https://git.codelinaro.org/clo/la" name="clo-la"/>
+    <default remote="clo-la" revision="dummy_revision" sync-c="true" sync-tags="false"/>
+    <project remote="clo-la" name="display/libgbm" path="vendor/qcom/opensource/display/libgbm" revision="bc6ae83b4f9267a9a7a254d6f7d3cc8733c2c554" upstream="refs/heads/display-le.lnx.5.10.r11-rel"/>
+    <project remote="clo-la" name="meta-qti-display" path="meta-qti-display" revision="23c2744a1167bd17262ce14df1a4ea63f519ddeb" upstream="refs/heads/display-le.lnx.5.10.r11-rel"/>
+    <project remote="clo-la" name="platform/hardware/qcom/display" path="hardware/qcom/display" revision="7876cc375ecd916063ebd9e32e933fb43174ff4a" upstream="refs/heads/display.lnx.11.10.r10-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/display-techpack.mk" src="config/display-techpack.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/display-product.mk" src="config/display-product.mk"/>
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/display-board.mk" src="config/display-board.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/opensource/display-core" path="vendor/qcom/opensource/display-core" revision="05e79385abf455fd0a128cdc93ab9c8ddfc69498" upstream="refs/heads/display.lnx.11.10.r10-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/display-core-product.mk" src="config/display-core-product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/opensource/display-devicetree" path="vendor/qcom/opensource/display-devicetree" revision="9da8aacaba26d5e02efbfbebaee67946ad2d3a1d" upstream="refs/heads/display-kernel.lnx.11.10.r9-rel"/>
+    <project remote="clo-la" name="platform/vendor/opensource/display-drivers" path="vendor/qcom/opensource/display-drivers" revision="f7262a33a9782810c6b457bc10a6508aae275e5e" upstream="refs/heads/display-kernel.lnx.11.10.r9-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/display_driver_product.mk" src="display_driver_product.mk"/>
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/display_driver_board.mk" src="display_driver_board.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/opensource/display-intf" path="vendor/qcom/opensource/display-intf" revision="4757ff7022f3e83d988dfaae82bcb6a8ebe9cc98" upstream="refs/heads/display-intf.lnx.1.0.r93-rel"/>
+    <project remote="clo-la" name="platform/vendor/opensource/mm-devicetree" path="vendor/qcom/opensource/mm-devicetree" revision="c04f55c821c786de42a8f8bec1cd5316a803a618" upstream="refs/heads/display-kernel.lnx.11.10.r9-rel"/>
+    <project remote="clo-la" name="platform/vendor/opensource/mm-drivers" path="vendor/qcom/opensource/mm-drivers" revision="f1c3ad6181d4f9dcceaa3558b9b06c1411307daa" upstream="refs/heads/display-kernel.lnx.11.10.r9-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/mm_driver_product.mk" src="mm_driver_product.mk"/>
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/mm_driver_board.mk" src="mm_driver_board.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/display/sdm-composer" path="vendor/qcom/opensource/display/sdm-composer" revision="a64ab4ab13d275a42b69ab3f0106b52a4fcdc4c2" upstream="refs/heads/display-le.lnx.5.10.r11-rel"/>
+</manifest>
